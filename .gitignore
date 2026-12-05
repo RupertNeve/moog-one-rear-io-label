@@ -1,0 +1,10 @@
+# Whitelist: only the label project files are tracked. Everything else in this
+# folder (reference photos, etc.) stays local.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build/
+!/output/
+.DS_Store
+__pycache__/
